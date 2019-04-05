@@ -5,7 +5,7 @@ dtoverlay=gpio-shutdown,gpio_pin=22
 dtparam=i2c_arm=on
 ```
 
-The DS3231 is for I2C sample, to use it add
+The DS3231 is for I2C sample. To use it, add
 ```
 dtoverlay=i2c-rtc,ds3231
 ```
